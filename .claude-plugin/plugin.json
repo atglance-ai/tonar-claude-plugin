@@ -1,0 +1,24 @@
+{
+  "name": "tonar",
+  "displayName": "Tonar",
+  "version": "0.13.1",
+  "description": "Ask what Swedish and Nordic TV, radio, podcasts, YouTube, TikTok and Instagram say about a brand or topic, using Tonar's media monitoring. Installing the plugin signs you in with your email (a free Tonar MCP account); Tonar customers sign in with their Tonar login and can set up monitors.",
+  "author": {
+    "name": "Tonar",
+    "url": "https://tonar.ai"
+  },
+  "homepage": "https://tonar.ai/agents",
+  "license": "MIT",
+  "keywords": [
+    "media monitoring",
+    "brand monitoring",
+    "PR",
+    "Nordic",
+    "Sweden",
+    "radio",
+    "TV",
+    "podcasts"
+  ],
+  "icon": "./assets/tonar-logo.png",
+  "privacyPolicyUrl": "https://tonar.ai/en/privacy"
+}

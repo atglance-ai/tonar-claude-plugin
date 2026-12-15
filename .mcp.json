@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tonar": {
+      "type": "http",
+      "url": "https://agents.tonar.ai/mcp?login"
+    }
+  }
+}
