@@ -7,15 +7,15 @@ metadata:
 
 # Set up a brand monitor
 
-Paid, or Freemium with a Tonar login. Monitors belong to a Tonar login. A brand monitor (varumärkesbevakning) follows one brand; for a subject rather than one brand, see [set up a topic monitor](../set-up-topic-monitor/SKILL.md).
+A paid plan, or the free version with a Tonar login. Monitors belong to a Tonar login. A brand monitor (varumärkesbevakning) follows one brand; for a subject rather than one brand, see [set up a topic monitor](../set-up-topic-monitor/SKILL.md).
 
 The free version keeps one brand monitor with email alerts (no push).
 
 ## Before you start
 
-If the user is not signed in, call `sign_in` first and continue once they have. If a tool answers `upgrade_required` or `account_not_linked`, explain that monitors need a paid account or a Tonar login (sales@tonar.ai) and stop; what you can offer instead is the brand's recent mentions: `search_brands`, then `get_brand_mentions`, shown as [present mentions](../present-mentions/SKILL.md) says.
+If the user is not signed in, call `sign_in` first and continue once they have. If a tool answers a plan refusal or `account_not_linked`, say plainly that monitors need a paid plan or a linked Tonar login and stop; what you can offer instead is the brand's recent mentions: `search_brands`, then `get_brand_mentions`, shown as [present mentions](../present-mentions/SKILL.md) says.
 
-In the free version, read `list_monitors` first. If the user already has a monitor, say the free version keeps one brand monitor: delete it or upgrade (sales@tonar.ai). `count_limit_reached` means the same.
+In the free version, read `list_monitors` first. If the user already has a monitor, say the free version keeps one brand monitor: delete it to choose another brand. `count_limit_reached` means the same.
 
 ## Steps
 
@@ -24,7 +24,7 @@ In the free version, read `list_monitors` first. If the user already has a monit
    - `collecting` false: Tonar does not collect mentions of this brand yet. Tell the user so in plain words ("Vi samlar inte in omnämnanden för X än"). It can still be monitored: Tonar then switches collection on and fetches the history, which takes some time.
 3. Ask whether the user wants notifications about new mentions. Nothing is on unless the user says yes.
    - Suggest email on weekdays at 08:00 first: `{"push": false, "email": {"days": ["mon", "tue", "wed", "thu", "fri"], "hours": [8]}}`. Hours are Swedish time.
-   - Push (`"push": true`) reaches only the Tonar mobile app: the user needs the app and must be signed in to it. Paid only.
+   - Push (`"push": true`) reaches only the Tonar mobile app: the user needs the app and must be signed in to it. Paid plans only.
    - For none, leave `notifications` out.
 4. Show the user the exact monitor you will create: the brand, the monitor's name (the brand's name unless they want another) and the notifications. Wait for their approval.
 5. `create_brand_monitor(brand_id="<brand_id>", name="<only if not the brand's name>", notifications=<the user's choice>)`. The search must be from the last 30 minutes; search again if it is older. If the answer has `changed` false and a `message`, the brand was already monitored and nothing was created: show the monitor the answer holds.
@@ -32,7 +32,7 @@ In the free version, read `list_monitors` first. If the user already has a monit
 
 ## Afterwards
 
-- Mentions: `get_mentions(monitor_id="<monitor_id>")`, shown as [present mentions](../present-mentions/SKILL.md) says. Own filters in the monitor (Paid): [own filters](../own-filters/SKILL.md).
+- Mentions: `get_mentions(monitor_id="<monitor_id>")`, shown as [present mentions](../present-mentions/SKILL.md) says. Own filters in the monitor (paid plans): [own filters](../own-filters/SKILL.md).
 - Change notifications: `update_monitor(monitor_id="<monitor_id>", notifications=<the complete new setting>)`; copy the current `notifications` from `get_monitor` and change only what the user asked for. Remove: `delete_monitor(monitor_id="<monitor_id>")`, after confirming the monitor's exact name.
 
 ## Always and never
