@@ -7,11 +7,11 @@ metadata:
 
 # Set up a topic monitor
 
-Paid only. Monitors belong to a Tonar login. A topic monitor (ämnesbevakning) follows a subject the user describes in their own words; Tonar writes what counts and never shows it. For one brand, see [set up a brand monitor](../set-up-brand-monitor/SKILL.md).
+Paid plans only. Monitors belong to a Tonar login. A topic monitor (ämnesbevakning) follows a subject the user describes in their own words; Tonar writes what counts and never shows it. For one brand, see [set up a brand monitor](../set-up-brand-monitor/SKILL.md).
 
 ## Before you start
 
-If the user is not signed in, call `sign_in` first. If a tool answers `upgrade_required` or `account_not_linked`, explain that monitors need a paid account or a Tonar login (sales@tonar.ai) and stop; offer Tonar's public topics (step 2) instead.
+If the user is not signed in, call `sign_in` first. If a tool answers a plan refusal or `account_not_linked`, say plainly that monitors need a paid plan or a linked Tonar login and stop; offer Tonar's public topics (step 2) instead.
 
 ## Steps
 
