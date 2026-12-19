@@ -7,7 +7,7 @@ metadata:
 
 # Own filters
 
-Paid only. An own filter is a tag inside one of the user's brand monitors: its instruction says in plain words which of that monitor's mentions get the tag. Filters exist only in brand monitors. If the user has no brand monitor yet, start with [set up a brand monitor](../set-up-brand-monitor/SKILL.md).
+Paid plans only. An own filter is a tag inside one of the user's brand monitors: its instruction says in plain words which of that monitor's mentions get the tag. Filters exist only in brand monitors. If the user has no brand monitor yet, start with [set up a brand monitor](../set-up-brand-monitor/SKILL.md).
 
 ## Find the monitor and its filters
 
