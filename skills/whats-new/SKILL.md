@@ -36,7 +36,7 @@ The user named a time (sedan igår, since Monday): skip `get_monitor`; `get_ment
 
 ## Answer
 
-- Talk to the user in plain everyday words, in their language. Never show tool names, field names, ids, codes or JSON; use the Tonar app's words (tonar://docs/talking-to-users).
+- Talk to the user in plain everyday words, in their language. Never show tool names, field names, ids, codes or JSON; use the Tonar app's words.
 - Why it happened, how it developed or a report on it: offer an analysis (`create_analysis`, where offered) rather than paging through the new mentions.
 - To pass an episode on: Share on Tonar's card, or `share_mentions(monitor_id="<monitor_id>", episode_id="<episode_id>")` for a link.
 - The number in `new_mentions` and the mentions read with `filters.since` can differ: Tonar counts a mention from when it found it, and `days` still limits the publication date. The app's new count also leaves out mentions the user already opened one by one. Report both as they are, without explaining the difference unless the user asks.

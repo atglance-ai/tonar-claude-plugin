@@ -40,7 +40,7 @@ Show the exact change and get approval first. Only what you pass changes.
 
 ## Never
 
-- Talk to the user in plain everyday words, in their language. Never show tool names, field names, ids, codes or JSON; use the Tonar app's words (tonar://docs/talking-to-users).
+- Talk to the user in plain everyday words, in their language. Never show tool names, field names, ids, codes or JSON; use the Tonar app's words.
 - Never create, change or delete a filter without the user's approval of that exact change.
 - After `unknown_outcome` the change may have been made: read `list_monitor_tags` before trying again. An error with code conflict means nothing was changed: read the filter again and ask the user.
 - Never invent mentions or counts; report what the tools return.

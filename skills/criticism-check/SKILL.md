@@ -22,7 +22,7 @@ Paid plans only. On Explore and the free version, the answer says what the plan 
 
 ## Answer
 
-- Talk to the user in plain everyday words, in their language. Never show tool names, field names, ids, codes or JSON; use the Tonar app's words (tonar://docs/talking-to-users).
+- Talk to the user in plain everyday words, in their language. Never show tool names, field names, ids, codes or JSON; use the Tonar app's words.
 - Lead with the numbers as they are: critical mentions and episodes in the period, and how many earned mentions there were in all when you read both. Never give criticism as a share of all mentions.
 - Compare buckets only as the numbers show them (for example: episodes with criticism, 12 in the first week, 3 in the last). The first and last bucket may hold only part of a week. With few mentions, say the numbers are too small to call a trend.
 - Then the strongest passages as [present mentions](../present-mentions/SKILL.md) says: strong criticism in national news lifted first, at most ten cards, highest reach first. To pass one on: Share on Tonar's card, or `share_mentions(monitor_id="<monitor_id>", episode_id="<episode_id>")` for a link.

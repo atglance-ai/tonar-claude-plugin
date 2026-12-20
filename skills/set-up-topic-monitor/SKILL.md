@@ -11,7 +11,7 @@ Paid plans only. Monitors belong to a Tonar login. A topic monitor (ämnesbevakn
 
 ## Before you start
 
-If the user is not signed in, call `sign_in` first. If a tool answers a plan refusal or `account_not_linked`, say plainly that monitors need a paid plan or a linked Tonar login and stop; offer Tonar's public topics (step 2) instead.
+Not signed in: the client shows Tonar's sign-in (or `sign_in` where listed). If a tool answers a plan refusal or `account_not_linked`, say plainly that monitors need a paid plan or a linked Tonar login and stop; offer Tonar's public topics (step 2) instead.
 
 ## Steps
 
@@ -40,7 +40,7 @@ If the user is not signed in, call `sign_in` first. If a tool answers a plan ref
 
 ## Always and never
 
-- Talk to the user in plain everyday words, in their language. Never show tool names, field names, ids, codes or JSON; use the Tonar app's words (tonar://docs/talking-to-users).
+- Talk to the user in plain everyday words, in their language. Never show tool names, field names, ids, codes or JSON; use the Tonar app's words.
 - Never save, change or delete a monitor without the user's approval of that exact change.
 - After `unknown_outcome` the change may have been made: read `list_monitors` or `get_monitor(monitor_id="<monitor_id>")` before trying again.
 - If Tonar cannot set up topic monitors right now, say so and try again later; never write a topic yourself.
