@@ -13,7 +13,7 @@ The free version keeps one brand monitor with email alerts (no push).
 
 ## Before you start
 
-If the user is not signed in, call `sign_in` first and continue once they have. If a tool answers a plan refusal or `account_not_linked`, say plainly that monitors need a paid plan or a linked Tonar login and stop; what you can offer instead is the brand's recent mentions: `search_brands`, then `get_brand_mentions`, shown as [present mentions](../present-mentions/SKILL.md) says.
+Not signed in: the client shows Tonar's sign-in (or `sign_in` where listed). If a tool answers a plan refusal or `account_not_linked`, say plainly that monitors need a paid plan or a linked Tonar login and stop; what you can offer instead is the brand's recent mentions: `search_brands`, then `get_brand_mentions`, shown as [present mentions](../present-mentions/SKILL.md) says.
 
 In the free version, read `list_monitors` first. If the user already has a monitor, say the free version keeps one brand monitor: delete it to choose another brand. `count_limit_reached` means the same.
 
@@ -37,7 +37,7 @@ In the free version, read `list_monitors` first. If the user already has a monit
 
 ## Always and never
 
-- Talk to the user in plain everyday words, in their language. Never show tool names, field names, ids, codes or JSON; use the Tonar app's words (tonar://docs/talking-to-users).
+- Talk to the user in plain everyday words, in their language. Never show tool names, field names, ids, codes or JSON; use the Tonar app's words.
 - Never create, change or delete a monitor without the user's approval of that exact change.
 - After `unknown_outcome` the change may have been made: read `list_monitors` before trying again. An error with code conflict means nothing was changed: read the monitor again and ask the user.
 - Never invent a status or a result; report what the tools return.
